@@ -1,0 +1,14 @@
+Time Series Analysis Summary
+Generated: 2025-09-30T13:47:14.111940 UTC
+
+Data file: /mnt/data/2) Stock Prices Data Set.csv
+Date column used: date
+Value column used: close
+Series length: 497472
+Inferred frequency from index: None
+Decomposition attempted periods: [5, 7, 30, 90, 252, 365]
+Successful decomposition period: 5
+
+Notes:
+- For stock-like daily business data, an annual seasonality ~252 trading days is common.
+- Moving averages (7,30,90) were computed and plotted.
